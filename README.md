@@ -2,7 +2,7 @@
 
 Transforma replays do CS2 em clipes MP4 em primeira pessoa. Grátis, para Windows, sem IA.
 
-![Janela de efeitos nas kills do CS Plays](tela.jpg)
+![CS Plays 1.0: efeitos nas kills, música no vídeo, Auto-Clipe com presets e download automático das partidas](banner.png)
 
 ## Baixar
 
@@ -18,6 +18,8 @@ Você precisa de Windows 10 ou 11, com a Steam e o CS2 instalados.
 - Grava tudo em primeira pessoa, em 16:9 ou 9:16.
 - Monta o vídeo com intro, títulos, câmera lenta, efeitos nas kills e música.
 - **Auto-Clipe:** escolha as partidas e um preset, e ele faz o vídeo.
+
+![Janela de efeitos nas kills do CS Plays](tela.jpg)
 
 ## Atualizar
 
